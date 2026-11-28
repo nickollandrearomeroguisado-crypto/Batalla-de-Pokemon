@@ -1,0 +1,29 @@
+:root {
+
+}
+
+html, body{
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.equipo_r{
+  background-color: rgb(177, 32, 32);
+  /* padding-bottom: 53.2rem; */
+}
+
+.equipo_b{
+  background-color: rgb(73, 171, 228);
+}
+
+.imagen-pokemon{
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 16rem;
+}
